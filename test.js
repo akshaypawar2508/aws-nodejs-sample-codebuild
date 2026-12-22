@@ -1,6 +1,6 @@
 /*************Test******************/
-var test = require('unit.js');
-var str = 'Hello, world!';
+const test = require('unit.js');
+const str = 'Hello, world!';
 
 test.string(str).startsWith('Hello');
 
